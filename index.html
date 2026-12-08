@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜜臀爱久久_蜜臀护理品牌_蜜臀裤与塑形养护</title>
+<meta name="description" content="蜜臀爱久久是专注臀腿线条养护与舒适塑形的品牌，提供蜜臀裤、蜜臀护理与日常养护方案，让曲线与自在同行。">
+<meta name="keywords" content="蜜臀爱久久,蜜臀护理,蜜臀裤,臀部塑形,曲线养护">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#6b3fa0;
+    --brand-2:#9b6fd4;
+    --brand-soft:#f2ecfa;
+    --accent:#e0658a;
+    --ink:#241d33;
+    --ink-2:#5a5270;
+    --line:#e6e0f0;
+    --bg:#faf8fd;
+    --white:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(80,50,130,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px;}
+  .wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 5%;}
+  h1,h2,h3{line-height:1.3;letter-spacing:.01em;}
+  h2{font-size:clamp(1.4rem,3.4vw,2rem);margin-bottom:.6em;}
+  h3{font-size:clamp(1.05rem,2.2vw,1.25rem);margin-bottom:.5em;color:var(--brand);}
+  p{color:var(--ink-2);margin-bottom:1em;}
+  section{padding:64px 0;}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand);
+    background:var(--brand-soft);padding:.3em 1em;border-radius:999px;margin-bottom:1em;
+  }
+
+  /* 头部导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(250,248,253,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.1rem;color:var(--ink);}
+  .logo .dot{
+    width:34px;height:34px;border-radius:50%;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+  }
+  nav ul{display:flex;gap:1.4rem;list-style:none;align-items:center;}
+  nav a{color:var(--ink-2);font-size:.95rem;font-weight:500;padding:.25rem 0;position:relative;}
+  nav a::after{
+    content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+    background:var(--brand);transition:width .25s ease;
+  }
+  nav a:hover::after,nav a:focus-visible::after{width:100%;}
+  .nav-cta{
+    background:var(--brand);color:#fff;padding:.5rem 1.1rem;border-radius:999px;
+    font-size:.9rem;font-weight:600;transition:transform .2s,background .2s;
+  }
+  .nav-cta:hover{background:var(--accent);color:#fff;text-decoration:none;transform:translateY(-2px);}
+  .menu-btn{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    width:44px;height:44px;font-size:1.2rem;color:var(--brand);cursor:pointer;
+  }
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(150deg,#f4eefd 0%,#fdf6fa 55%,#f7f3ff 100%);
+    padding:clamp(48px,7vw,88px) 0;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;}
+  .hero h1{font-size:clamp(2rem,5.2vw,3.2rem);color:var(--ink);margin-bottom:.5em;}
+  .hero h1 span{color:var(--brand);}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);max-width:34em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-block;padding:.75rem 1.6rem;border-radius:999px;font-weight:600;
+    font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;}
+  .btn-primary:hover{background:var(--accent);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+  .btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-2);}
+  .btn-ghost:hover{background:var(--brand-soft);text-decoration:none;}
+  .hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+  .hero-stats{display:flex;gap:2.2rem;margin-top:2rem;flex-wrap:wrap;}
+  .hero-stats .num{font-size:1.6rem;font-weight:700;color:var(--brand);display:block;line-height:1.2;}
+  .hero-stats .lab{font-size:.82rem;color:var(--ink-2);}
+
+  /* 通用卡片网格 */
+  .grid{display:grid;gap:1.4rem;}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.6rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-2);}
+  .card .ico{font-size:1.5rem;margin-bottom:.6rem;display:inline-block;}
+
+  /* 筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1.8rem;}
+  .chip{
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);
+    padding:.45rem 1.05rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+  .search-row input{
+    flex:1 1 240px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:12px;
+    font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .search-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px var(--brand-soft);}
+  .no-result{display:none;color:var(--accent);font-weight:600;}
+
+  /* 列表型条目（资讯） */
+  .article-item{
+    display:grid;grid-template-columns:120px 1fr;gap:1.2rem;background:#fff;
+    border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin-bottom:1rem;
+    transition:.25s;
+  }
+  .article-item:hover{box-shadow:var(--shadow);border-color:var(--brand-2);}
+  .article-item img{border-radius:10px;height:100%;object-fit:cover;}
+  .article-item .meta{font-size:.8rem;color:var(--brand-2);letter-spacing:.05em;margin-bottom:.3em;}
+  .article-item h3{margin-bottom:.3em;}
+
+  /* 产品卡 */
+  .product{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column;}
+  .product:hover{box-shadow:var(--shadow);transform:translateY(-6px);}
+  .product img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .product .body{padding:1.2rem;flex:1;display:flex;flex-direction:column;}
+  .product .tag{font-size:.75rem;color:var(--brand);background:var(--brand-soft);display:inline-block;padding:.15em .7em;border-radius:999px;margin-bottom:.6em;align-self:flex-start;}
+  .actions{display:flex;align-items:center;gap:.9rem;margin-top:auto;padding-top:.9rem;}
+  .act{
+    background:none;border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;
+    font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.35rem;
+  }
+  .act:hover{border-color:var(--brand-2);color:var(--brand);}
+  .act.liked{background:#fdeef4;border-color:var(--accent);color:var(--accent);}
+  .act.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);}
+
+  /* FAQ */
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{
+    width:100%;background:none;border:none;text-align:left;font-size:1rem;font-weight:600;
+    color:var(--ink);padding:1.1rem .2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{color:var(--brand);}
+  .faq-q .sign{color:var(--brand);font-size:1.25rem;transition:transform .25s;flex:0 0 auto;}
+  .faq-item.open .sign{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{padding:0 .2rem 1.1rem;margin:0;}
+
+  /* 品牌简介 */
+  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:center;}
+  .about-grid img{border-radius:20px;box-shadow:var(--shadow);}
+  .quote{
+    border-left:4px solid var(--brand-2);padding:.4rem 0 .4rem 1.2rem;margin:1.4rem 0;
+    color:var(--brand);font-weight:600;
+  }
+
+  /* 订阅 */
+  .subscribe{
+    background:linear-gradient(135deg,var(--brand) 0%,#8247b8 55%,var(--accent) 100%);
+    color:#fff;border-radius:24px;padding:clamp(28px,5vw,56px);text-align:center;
+  }
+  .subscribe h2{color:#fff;}
+  .subscribe p{color:rgba(255,255,255,.9);}
+  .sub-form{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;margin-top:1.4rem;}
+  .sub-form input{
+    flex:1 1 260px;max-width:360px;padding:.8rem 1.1rem;border-radius:999px;border:none;font-size:.95rem;color:var(--ink);
+  }
+  .sub-form button{background:#fff;color:var(--brand);border:none;border-radius:999px;padding:.8rem 1.8rem;font-weight:700;cursor:pointer;transition:.2s;}
+  .sub-form button:hover{background:var(--brand-soft);}
+  .sub-msg{margin-top:.9rem;font-size:.9rem;min-height:1.4em;color:#fff;font-weight:600;}
+
+  /* 页脚 */
+  footer.site{background:#1e1730;color:#c8c1da;padding:56px 0 24px;font-size:.92rem;}
+  footer.site a{color:#d9d0ee;}
+  footer.site a:hover{color:#fff;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+  .foot-grid h4{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+  .foot-grid ul{list-style:none;}
+  .foot-grid li{margin-bottom:.5rem;}
+  .foot-brand .dot{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:grid;place-items:center;color:#fff;font-size:.75rem;font-weight:700;}
+  .foot-brand .logo{color:#fff;margin-bottom:.8rem;}
+  .copy{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.82rem;color:#9c93b5;}
+
+  /* toast / 回到顶部 */
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+    background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;
+    z-index:99;transition:.3s;box-shadow:var(--shadow);max-width:90vw;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+    display:none;place-items:center;box-shadow:var(--shadow);z-index:90;transition:.2s;
+  }
+  .to-top.show{display:grid;}
+  .to-top:hover{background:var(--accent);transform:translateY(-3px);}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .g3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    section{padding:48px 0;}
+    .menu-btn{display:block;}
+    nav{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+    }
+    nav.open{max-height:420px;}
+    nav ul{flex-direction:column;align-items:flex-start;gap:0;padding:.6rem 5% 1rem;}
+    nav li{width:100%;padding:.55rem 0;border-bottom:1px dashed var(--line);}
+    nav li:last-child{border-bottom:none;padding-top:.9rem;}
+    .hero-grid,.about-grid{grid-template-columns:1fr;}
+    .g3,.g2{grid-template-columns:1fr;}
+    .article-item{grid-template-columns:1fr;}
+    .article-item img{aspect-ratio:16/9;}
+    .hero-stats{gap:1.4rem;}
+    .foot-grid{grid-template-columns:1fr;}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"蜜臀爱久久",
+  "alternateName":"蜜臀爱久久品牌",
+  "description":"蜜臀爱久久是专注臀腿线条养护与舒适塑形的品牌，围绕蜜臀裤、蜜臀护理与日常养护提供产品与服务。",
+  "url":"https://www.mitunaijiu.com/",
+  "foundingDate":"2019",
+  "areaServed":"CN",
+  "slogan":"让曲线与自在同行",
+  "sameAs":["https://www.mitunaijiu.com/about"],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"1268"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="蜜臀爱久久官网首页">
+      <span class="dot">蜜</span>
+      <span>蜜臀爱久久</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept">品牌理念</a></li>
+        <li><a href="#care">养护方案</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#insight">养护洞察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a class="nav-cta" href="#subscribe">预约体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">蜜臀护理 · 舒适塑形</span>
+        <h1 id="hero-title">蜜臀爱久久</h1>
+        <p class="lead">蜜臀爱久久以“温和贴合、长期养护”为核心，把臀腿线条的日常管理变成一件轻松的小事。从面料、剪裁到穿着节奏，我们更在意身体真实的感受，让每一次提拉都自然、不紧绷。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品系列</a>
+          <a class="btn btn-ghost" href="#care">了解养护方案</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num">7年</span><span class="lab">专注臀腿养护研发</span></div>
+          <div><span class="num">32万+</span><span class="lab">累计服务用户</span></div>
+          <div><span class="num">4.8/5</span><span class="lab">用户综合体验评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80" alt="蜜臀爱久久品牌形象：穿着舒适塑形服装的模特进行日常伸展" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="concept" aria-labelledby="concept-title">
+    <div class="wrap">
+      <span class="eyebrow">品牌理念</span>
+      <h2 id="concept-title">蜜臀爱久久，是对身体耐心的陪伴</h2>
+      <p>“爱久久”不追求一夜之间的改变，而是相信长期主义。蜜臀爱久久把蜜臀护理拆解为贴合、透气、支撑、放松四个关键词，用可坚持的日常代替高压训练，用舒适的穿着代替紧绷束缚。我们希望用户在选择蜜臀护理产品时，首先想到的是“身体是否舒服”，而不是“看起来够不够”。</p>
+      <div class="grid g3" style="margin-top:2rem;">
+        <article class="card">
+          <span class="ico" aria-hidden="true">◐</span>
+          <h3>温和贴合</h3>
+          <p>依据人体臀腿曲线分区分压，蜜臀裤的走线顺着肌肉走向延展，坐下、行走、弯腰都保持自然贴合，减少勒痕与卷边困扰。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">◑</span>
+          <h3>透气亲肤</h3>
+          <p>内层选用亲肤纱线与网眼结构，长时间穿着也能保持干爽。蜜臀护理的舒适感来自面料，而不是厚重堆叠。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">◒</span>
+          <h3>轻支撑感</h3>
+          <p>以柔和的包裹替代强硬压迫，让臀腿在活动中获得稳定支持，配合日常拉伸，形成可持续的曲线养护节奏。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">◓</span>
+          <h3>日常可坚持</h3>
+          <p>把蜜臀护理融入通勤、居家、运动后的放松时刻，每天十几分钟，积累成半年后的明显变化。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">◔</span>
+          <h3>科学记录</h3>
+          <p>品牌提供围度记录与穿着建议参考，帮助用户观察自身节奏，理解身体对蜜臀护理方案的真实反馈。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">◕</span>
+          <h3>友好售后</h3>
+          <p>尺码不合适可换新，穿着疑问由顾问一对一解答。蜜臀爱久久把信任建立在每一次耐心的沟通里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 养护方案 -->
+  <section id="care" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="care-title">
+    <div class="wrap">
+      <span class="eyebrow">养护方案</span>
+      <h2 id="care-title">三步建立属于自己的蜜臀护理节奏</h2>
+      <p>蜜臀爱久久把养护流程整理成清晰的三个阶段，适合刚开始关注臀腿线条的新手，也适合已经形成习惯的老用户复盘调整。方案以周为单位推进，不设硬性门槛。</p>
+      <div class="grid g3" style="margin-top:2rem;">
+        <article class="card">
+          <h3>第一阶段 · 认识身体</h3>
+          <p>用软尺记录臀围、大腿围与日常久坐时长，观察左右两侧差异。蜜臀护理的第一步不是训练，而是理解自己。建议第 1 周每天早晚各记录一次，形成基准数据。</p>
+        </article>
+        <article class="card">
+          <h3>第二阶段 · 舒适穿着</h3>
+          <p>在通勤与居家场景中交替穿着蜜臀裤，单次不超过 6 小时，给皮肤留出放松时段。配合简单的臀桥与侧抬腿动作，让蜜臀护理与轻运动自然衔接。</p>
+        </article>
+        <article class="card">
+          <h3>第三阶段 · 稳定复盘</h3>
+          <p>每 4 周回顾一次围度记录与穿着感受，如出现压痕明显或闷热，及时调整尺码与场景。蜜臀爱久久建议把复盘当作一次与身体的对话，而非考核。</p>
+        </article>
+      </div>
+      <blockquote class="quote">“养护不是用力，而是持续。”——蜜臀爱久久养护顾问笔记</blockquote>
+    </div>
+  </section>
+
+  <!-- 产品系列 + 筛选 + 点赞收藏 -->
+  <section id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <span class="eyebrow">产品系列</span>
+      <h2 id="products-title">蜜臀爱久久产品与养护组合</h2>
+      <p>以下为品牌当前主推的蜜臀护理相关产品与组合方案。可通过关键词搜索或标签筛选快速定位适合自己场景的选择。</p>
+
+      <div class="search-row" style="margin-top:1.6rem;">
+        <input type="search" id="productSearch" placeholder="搜索产品，例如：通勤、高腰、运动" aria-label="搜索产品">
+        <div class="filter-bar" style="margin:0;">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="通勤">通勤</button>
+          <button class="chip" data-filter="居家">居家</button>
+          <button class="chip" data-filter="运动">运动</button>
+          <button class="chip" data-filter="组合">组合</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="productGrid">
+        <article class="product" data-tags="通勤 高腰">
+          <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=700&q=80" alt="蜜臀爱久久高腰通勤蜜臀裤产品展示" width="700" height="525" loading="lazy">
+          <div class="body">
+            <span class="tag">通勤</span>
+            <h3>高腰通勤蜜臀裤</h3>
+            <p>中高腰剪裁配合柔性分区，适配久坐办公场景，外穿内搭都自然。是蜜臀爱久久销量稳定的基础款。</p>
+            <div class="actions">
+              <button class="act like" data-count="126" aria-pressed="false">♡ <span>126</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-tags="居家 轻薄">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" alt="蜜臀爱久久居家轻薄养护蜜臀裤展示" width="700" height="525" loading="lazy">
+          <div class="body">
+            <span class="tag">居家</span>
+            <h3>居家轻薄养护款</h3>
+            <p>轻薄网眼面料，适合居家放松与睡前穿着，强调蜜臀护理中的透气与松弛感，不给身体额外压力。</p>
+            <div class="actions">
+              <button class="act like" data-count="98" aria-pressed="false">♡ <span>98</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-tags="运动 支撑">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=80" alt="蜜臀爱久久运动支撑型蜜臀裤训练场景展示" width="700" height="525" loading="lazy">
+          <div class="body">
+            <span class="tag">运动</span>
+            <h3>运动支撑型蜜臀裤</h3>
+            <p>面向轻力量训练与拉伸场景，回弹表现稳定，帮助用户在运动中获得臀腿的柔和支撑与包裹。</p>
+            <div class="actions">
+              <button class="act like" data-count="154" aria-pressed="false">♡ <span>154</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-tags="组合 养护">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=80" alt="蜜臀爱久久蜜臀护理组合套装与拉伸辅助用品" width="700" height="525" loading="lazy">
+          <div class="body">
+            <span class="tag">组合</span>
+            <h3>蜜臀护理入门组合</h3>
+            <p>含通勤款与居家款各一件，附养护记录卡与拉伸指引，适合初次接触蜜臀爱久久的用户系统体验。</p>
+            <div class="actions">
+              <button class="act like" data-count="203" aria-pressed="false">♡ <span>203</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-tags="运动 高弹">
+          <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=700&q=80" alt="蜜臀爱久久高弹运动蜜臀裤细节展示" width="700" height="525" loading="lazy">
+          <div class="body">
+            <span class="tag">运动</span>
+            <h3>高弹训练蜜臀裤</h3>
+            <p>针对深蹲与臀桥动作优化延展性，蹲起过程不卷边。蜜臀护理与训练配合，形成可持续的运动习惯。</p>
+            <div class="actions">
+              <button class="act like" data-count="176" aria-pressed="false">♡ <span>176</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-tags="通勤 无痕">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="蜜臀爱久久无痕通勤蜜臀裤搭配日常着装" width="700" height="525" loading="lazy">
+          <div class="body">
+            <span class="tag">通勤</span>
+            <h3>无痕日常款</h3>
+            <p>追求外衣下的平整观感，接缝平顺，减少衣物摩擦。蜜臀爱久久希望蜜臀护理不以牺牲穿搭自由为代价。</p>
+            <div class="actions">
+              <button class="act like" data-count="88" aria-pressed="false">♡ <span>88</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的产品，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 养护洞察（资讯） -->
+  <section id="insight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="insight-title">
+    <div class="wrap">
+      <span class="eyebrow">养护洞察</span>
+      <h2 id="insight-title">关于蜜臀护理的观察与笔记</h2>
+      <p>蜜臀爱久久编辑团队整理了一段时间以来用户的常见问题与养护心得，形成下列观察笔记，供关注臀腿线条的朋友参考。</p>
+
+      <div style="margin-top:1.8rem;">
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=400&q=80" alt="蜜臀护理观察：久坐人群的臀腿放松练习" width="400" height="300" loading="lazy">
+          <div>
+            <p class="meta">养护观察 · 2026-11-18</p>
+            <h3>久坐之后，蜜臀护理先做“放松”再做“提拉”</h3>
+            <p>不少用户反馈下班后直接穿紧致款会觉得紧绷。蜜臀爱久久建议先做 5 分钟臀腿拉伸，让肌肉从久坐状态中松开，再进入蜜臀护理流程，穿着的舒适度与坚持度都会明显提高。</p>
+          </div>
+        </article>
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=400&q=80" alt="蜜臀护理搭配清淡饮食的日常餐桌场景" width="400" height="300" loading="lazy">
+          <div>
+            <p class="meta">生活方式 · 2026-10-29</p>
+            <h3>蜜臀护理不只是穿着，饮食节奏同样影响状态</h3>
+            <p>高盐与长时间不喝水容易让身体出现浮肿感。蜜臀护理的日常建议里，规律饮水与适度蛋白质摄入被反复提及，它们让线条的变化更稳定，也让穿着体验更轻松。</p>
+          </div>
+        </article>
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1550345332-09e3ac987658?auto=format&fit=crop&w=400&q=80" alt="蜜臀爱久久用户记录围度变化的护理笔记本" width="400" height="300" loading="lazy">
+          <div>
+            <p class="meta">用户方法 · 2026-09-12</p>
+            <h3>用一张记录卡，把蜜臀护理变成可回看的习惯</h3>
+            <p>品牌随组合套装提供的记录卡被不少用户长期使用。每周记录围度、穿着时长与主观舒适度三项，4 周后回看，能清楚知道哪一款蜜臀裤更适合自己的日常节奏。</p>
+          </div>
+        </article>
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=400&q=80" alt="蜜臀爱久久面料透气性测试的细节特写" width="400" query="80" loading="lazy">
+          <div>
+            <p class="meta">产品解析 · 2026-08-05</p>
+            <h3>为什么蜜臀爱久久坚持在透气性上做加法</h3>
+            <p>贴身类产品的闷热感往往是放弃坚持的主要原因。品牌在面料结构上采用分区网眼设计，让空气在运动中流动，减少长时间穿着的不适，这也成为蜜臀护理能够长期坚持的基础。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌简介 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" alt="蜜臀爱久久品牌团队进行臀腿养护课程研讨" width="800" height="600" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">关于品牌</span>
+        <h2 id="about-title">蜜臀爱久久是一支怎样的团队</h2>
+        <p>蜜臀爱久久成立于 2019 年，团队由服装结构设计、面料研究与运动康复背景的成员组成。我们长期关注臀腿线条相关的日常养护话题，围绕蜜臀裤、养护记录与轻运动指引，形成一套温和、可执行的产品体系。</p>
+        <p>品牌坚持小批量迭代，每一款蜜臀护理产品上市前都会经过多轮真实场景试穿，收集久坐、通勤、训练等不同状态下的反馈，再调整版型与面料。我们相信，只有身体认可的舒适，才值得被推荐。</p>
+        <p>线下，蜜臀爱久久与城市中的轻运动空间保持交流，定期举办臀腿放松与体态观察的小型分享会，把蜜臀护理的经验放回真实生活里讨论，而不是停留在参数与话术之中。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="faq-title">
+    <div class="wrap" style="max-width:900px;">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faq-title">关于蜜臀护理，你可能想知道</h2>
+      <div style="margin-top:1.4rem;">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜜臀爱久久的蜜臀裤适合每天穿吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议按场景交替穿着，单次不超过 6 小时，并给皮肤留出放松时段。蜜臀护理强调舒适与可持续，如果你的皮肤出现明显压痕或闷热感，应当缩短穿着时间或更换尺码。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何选择适合自己的尺码？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先量臀围与腰围，再对照页面尺码说明选择。介于两个尺码之间时，日常久坐人群可以优先考虑偏大一码。蜜臀爱久久支持尺码不合适免费换新，遇到疑问也可以联系顾问获取建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜜臀护理需要配合运动吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>配合轻运动效果更稳定，但不必追求强度。臀桥、侧抬腿、拉伸这类低门槛动作，每天十几分钟即可。蜜臀爱久久更看重动作是否规律，而不是一次做多少组。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">初次接触，推荐从哪款开始？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>推荐蜜臀护理入门组合，含通勤与居家各一件，能覆盖多数日常场景，也便于比较不同款式的贴合感。确认偏好后，再单独补充运动款会是更稳妥的路径。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <h2 id="sub-title">预约蜜臀护理体验</h2>
+        <p>留下联系方式，蜜臀爱久久顾问将为你提供尺码建议、穿着节奏与养护方案参考。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">立即预约</button>
+        </form>
+        <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="dot">蜜</span>蜜臀爱久久</div>
+        <p style="color:#b3a9c9;">专注臀腿线条养护与舒适塑形。让曲线与自在同行，把蜜臀护理变成可以长期坚持的日常。</p>
+        <p style="margin-top:.6rem;"><a href="#top" id="copyLink">复制本页链接</a></p>
+      </div>
+      <div>
+        <h4>了解品牌</h4>
+        <ul>
+          <li><a href="#concept">品牌理念</a></li>
+          <li><a href="#about">关于团队</a></li>
+          <li><a href="#care">养护方案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>选购</h4>
+        <ul>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#products">通勤款</a></li>
+          <li><a href="#products">运动款</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#insight">养护洞察</a></li>
+          <li><a href="#subscribe">预约体验</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 蜜臀爱久久 · 臀腿线条养护与舒适塑形品牌 · 本页内容仅作产品与理念介绍</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(mainNav.classList.contains('open')){
+        mainNav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 产品搜索 + 标签筛选 */
+  var searchInput = document.getElementById('productSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var products = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product'));
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    products.forEach(function(p){
+      var tags = (p.getAttribute('data-tags') || '').toLowerCase();
+      var text = p.textContent.toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter.toLowerCase()) !== -1;
+      var matchKw = !kw || tags.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var ok = matchFilter && matchKw;
+      p.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    var span = btn.querySelector('span');
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = liked ? base + 1 : base;
+      span.textContent = String(n);
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? a.scrollHeight + 40 + 'px' : '0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请填写有效的邮箱地址，方便顾问与你联系。';
+      subMsg.style.color = '#ffe1ec';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '预约已提交，蜜臀爱久久顾问将在 1 个工作日内联系你。';
+    subMsg.style.color = '#ffffff';
+    subForm.reset();
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('可长按地址栏复制本页链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
